@@ -18,6 +18,6 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/stack-light.svg"><img src="./assets/terminal/stack-dark.svg" width="100%" alt="Java, Python, TypeScript, React, Node.js, Socket.io, PostgreSQL, Redis, MongoDB, Git and Docker"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/activity-light.svg"><img src="./assets/terminal/activity-dark.svg" width="100%" alt="GitHub activity over the past year, weekly contributions and public repositories by primary language"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/activity-light.svg"><img src="./assets/terminal/activity-dark.svg" width="100%" alt="GitHub activity over the past year, weekly contributions and public repository count"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shubhankarmaity/Shubhankarmaity/output/github-contribution-grid-snake-dark.svg"><img width="100%" src="https://raw.githubusercontent.com/Shubhankarmaity/Shubhankarmaity/output/github-contribution-grid-snake.svg" alt="Animated contribution snake"></picture>

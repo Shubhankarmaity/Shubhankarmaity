@@ -1,5 +1,4 @@
 """Build the two GitHub activity cards from public data only."""
-from collections import Counter
 from datetime import date
 from urllib.request import Request, urlopen
 import json
@@ -56,7 +55,6 @@ def draw(html, repos):
     for count in days:
         run = run + 1 if count else 0
         best = max(best, run)
-    langs = Counter(r['language'] for r in repos if r['language'])
     weeks = [sum(days[i:i+7]) for i in range(365-182,365,7)]
     top = max(30, math.ceil(max(weeks)/30)*30)
     summary = f'{sum(days):,} contributions in 365 days, {best} days longest streak, {len(repos)} public repositories'
@@ -70,13 +68,12 @@ def draw(html, repos):
             x = 26 + i*286
             tile = rect(x,76,270,109,14) + txt(x+21,110,label,18,muted)
             z += fade(tile + txt(x+21,160,str(value),37,[cyan,purple,green,fg][i],b=700),.05+.13*i)
-        z += rect(26,204,684,299,14) + rect(726,204,428,299,14)
-        z += txt(50,245,'Weekly contributions',22,b=700) + txt(682,244,'26 weeks',16,muted,'end')
-        z += txt(750,245,'Repos by primary language',21,b=700)
+        z += rect(26,204,1128,299,14)
+        z += txt(50,245,'Weekly contributions',22,b=700) + txt(1128,244,'26 weeks',16,muted,'end')
         for j in range(4):
             y = 438-51*j
-            z += txt(85,y+5,str(top*j//3),15,muted,'end') + f'<path stroke="{line}" d="M96 {y}H682"/>'
-        points = [(100+i*23,round(438-v*153/top,1)) for i,v in enumerate(weeks)]
+            z += txt(85,y+5,str(top*j//3),15,muted,'end') + f'<path stroke="{line}" d="M96 {y}H1128"/>'
+        points = [(100+i*40.8,round(438-v*153/top,1)) for i,v in enumerate(weeks)]
         path = 'M'+' L'.join(f'{x} {y}' for x,y in points)
         z += '<defs><linearGradient id="fill" x2="0" y2="1">'+f'<stop stop-color="{cyan}" stop-opacity=".32"/><stop offset="1" stop-color="{cyan}" stop-opacity=".02"/></linearGradient></defs>'
         z += f'<path d="{path} V438 H100 Z" fill="url(#fill)"/>'
@@ -86,13 +83,6 @@ def draw(html, repos):
             if i%5 == 0:
                 z += txt(x,475,dates[-176+i*7].strftime('%d %b'),15,muted,'middle')
         z += f'<circle cx="{x}" cy="{y}" r="7" fill="none" stroke="{green}" stroke-width="2">'+ani('r','5;12',2)+ani('opacity','1;0',2)+'</circle>'
-        for i,(name,count) in enumerate(sorted(langs.items(),key=lambda p:(-p[1],p[0]))[:5]):
-            y = 290 + 43*i
-            label = name if len(name)<=13 else name[:12]+'…'
-            w = round(177*count/max(langs.values()))
-            z += txt(750,y,label,17) + txt(1127,y,str(count),18,fg,'end',700)
-            z += rect(908,y-12,177,10,5,line,'none')
-            z += rect(908,y-12,w,10,5,colors[i%3],'none',f'<animate attributeName="width" from="0" to="{w}" dur="{1+i*.22}s" fill="freeze"/>')
         z += txt(34,544,'git log --graph',16,green) + txt(1144,544,'github.com/'+USER,16,muted,'end')
         save('activity',568,summary,z)
 
