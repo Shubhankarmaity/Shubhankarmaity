@@ -4,15 +4,15 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/experience-light.svg"><img src="./assets/terminal/experience-dark.svg" width="100%" alt="Full-stack internship at Academy of Skill Development, July to October 2026. MERN training at Apna College. Nexathon finalist."></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/reachinbox-light.svg"><img src="./assets/terminal/reachinbox-dark.svg" width="100%" alt="Reachinbox | Redis and BullMQ queue email jobs. Workers enforce hourly limits and prevent duplicate sends."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/reachinbox-light.svg"><img src="./assets/terminal/reachinbox-dark.svg" width="100%" alt="Reachinbox | BullMQ workers use Redis to schedule delivery, limit hourly sends and prevent duplicates."></picture>
 
 <p align="center"><a href="https://github.com/Shubhankarmaity/reachinbox-email-scheduler"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/source-light.svg"><img src="./assets/terminal/source-dark.svg" width="174" alt="Source code"></picture></a> &nbsp; <a href="https://reachinbox-email-scheduler-rosy-eight.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/demo-light.svg"><img src="./assets/terminal/demo-dark.svg" width="154" alt="Live demo"></picture></a></p>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/medicare-light.svg"><img src="./assets/terminal/medicare-dark.svg" width="100%" alt="MediCare Plus | Book visits, dispatch ambulances and track them live. A Python service recommends hospitals."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/medicare-light.svg"><img src="./assets/terminal/medicare-dark.svg" width="100%" alt="MediCare Plus | Patients book visits and track ambulances live. A Python service recommends hospitals."></picture>
 
 <p align="center"><a href="https://github.com/Shubhankarmaity/MediCare-Plus"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/source-light.svg"><img src="./assets/terminal/source-dark.svg" width="174" alt="Source code"></picture></a> &nbsp; <a href="https://medi-care-plus-gules.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/demo-light.svg"><img src="./assets/terminal/demo-dark.svg" width="154" alt="Live demo"></picture></a></p>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/nlp-light.svg"><img src="./assets/terminal/nlp-dark.svg" width="100%" alt="Regional Language AI Assistant | The assistant detects urban and rural dialects and adapts its replies as the conversation evolves."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/nlp-light.svg"><img src="./assets/terminal/nlp-dark.svg" width="100%" alt="Regional Language AI Assistant | Users speak or type in a local dialect. The assistant adapts its replies to their language."></picture>
 
 <p align="center"><a href="https://github.com/Shubhankarmaity/regional-language-nlp-platform-ai-assistant"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal/source-light.svg"><img src="./assets/terminal/source-dark.svg" width="174" alt="Source code"></picture></a></p>
 
