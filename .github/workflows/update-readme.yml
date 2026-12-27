@@ -18,9 +18,6 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install dependencies
-        run: pip install requests
-
       - name: Run updater
         run: python update.py
 
@@ -28,6 +25,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git diff --cached --quiet || git commit -m "chore: auto-update README stats"
+          git add assets/terminal/activity-{dark,light}.svg
+          git diff --cached --quiet || git commit -m "chore: refresh GitHub activity cards"
           git push
