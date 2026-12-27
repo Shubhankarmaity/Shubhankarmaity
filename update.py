@@ -83,6 +83,14 @@ def draw(html, repos):
             if i%5 == 0:
                 z += txt(x,475,dates[-176+i*7].strftime('%d %b'),15,muted,'middle')
         z += f'<circle cx="{x}" cy="{y}" r="7" fill="none" stroke="{green}" stroke-width="2">'+ani('r','5;12',2)+ani('opacity','1;0',2)+'</circle>'
+        # Move a marker along the actual data points at a constant pace per week.
+        z += '<style>@keyframes follow{'
+        for i, (px, py) in enumerate(points):
+            z += f'{4*i}%{{transform:translate({px:.1f}px,{py}px)}}'
+        z += '} .tracker{animation:follow 18s linear infinite}'
+        z += '@media(prefers-reduced-motion:reduce){.tracker{display:none}}</style>'
+        z += f'<g class="tracker" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.04;.96;1" dur="18s" repeatCount="indefinite"/>'
+        z += f'<circle r="13" fill="{cyan}" opacity=".19"/><circle r="5" fill="{fg}" stroke="{cyan}" stroke-width="2"/></g>'
         z += txt(34,544,'git log --graph',16,green) + txt(1144,544,'github.com/'+USER,16,muted,'end')
         save('activity',568,summary,z)
 
